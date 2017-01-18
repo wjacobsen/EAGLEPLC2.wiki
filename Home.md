@@ -1,0 +1,5 @@
+[Modicon](https://www.eagleplc.com/collections/schneider-electric-modicon)
+[FANUC](https://www.eagleplc.com/collections/fanuc)
+[Control Techniques](https://www.eagleplc.com/collections/control-techniques)
+[Siemens](https://www.eagleplc.com/collections/siemens)
+[Yaskawa](https://www.eagleplc.com/collections/yaskawa)
